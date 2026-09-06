@@ -13,6 +13,6 @@ Production compilation and packaged first-run launch were observed. Installation
 task execution, the update cycle, and full desktop completion remain unverified.
 The initial updated-at field displayed `Not set`, which remains an open finding.
 
-See [issue 21](https://github.com/Ding-Ding-Projects/material-designer/issues/21)
+See [issue 17](https://github.com/Ding-Ding-Projects/material-designer/issues/17)
 and [the current handoff](https://github.com/Ding-Ding-Projects/material-designer/blob/main/HANDOFF.md)
 for retained work, focused test results, and remaining verification.
