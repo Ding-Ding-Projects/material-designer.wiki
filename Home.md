@@ -16,6 +16,10 @@ itself to.
 | **Build log** | [Rolling Discussion](https://github.com/Ding-Ding-Projects/material-designer/discussions/1) |
 | **Licence** | Apache-2.0 |
 
+## Current task-resume repair
+
+See [Task-resume helper repair](Task-resume-helper) for the September 2026 import correction and its exact verification boundary. Older status statements below are historical.
+
 ## Wiki contents
 
 | Page | What it covers |
