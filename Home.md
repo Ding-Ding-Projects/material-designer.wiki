@@ -1,5 +1,9 @@
 # Material Designer
 
+## Current delivery recovery
+
+See [Release and Pages recovery](Release-Pages-Recovery) for the September 2026 publication repair and its source-bound verification. Historical statements below are not evidence for the current candidate.
+
 A Material Design 3 rebuild of a local-first design workspace.
 
 The application source lives in `design/` and is a byte-for-byte copy of the
